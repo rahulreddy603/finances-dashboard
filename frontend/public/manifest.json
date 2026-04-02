@@ -1,0 +1,9 @@
+{
+  "short_name": "Finance Dashboard",
+  "name": "Finance Dashboard App",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
